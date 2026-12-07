@@ -77,7 +77,7 @@ Grab the latest optimized, signed build from the [**Releases**](https://github.c
 |---|---|
 | **Current version** | [v1.0.6](https://github.com/RUPESHADHIKARI/Melora/releases/tag/v1.0.6) |
 | **APK** | [`Melora-v1.0.6.apk`](https://github.com/RUPESHADHIKARI/Melora/releases/download/v1.0.6/Melora-v1.0.6.apk) (~25.6 MB) |
-| **SHA-256** | `3CB24ECFE4B1CE06724123DF2C3C18F92EA028FAB64846A01B69D7F5608D74D1` |
+| **SHA-256** | `4000ae5dd4eb6f4009eb04d86236d58834ba2bb64e63034e4e29fcb6baa2dc3b` |
 | **Package** | `com.melora.app` (label: *Melora - by Rupesh*) |
 | **Requires** | Android 8.0 (API 26) or newer |
 
