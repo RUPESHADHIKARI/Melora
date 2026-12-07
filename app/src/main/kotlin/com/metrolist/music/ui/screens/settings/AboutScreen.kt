@@ -122,6 +122,9 @@ private const val DEV_GITHUB_URL = "https://github.com/RUPESHADHIKARI"
 private const val DEV_WEBSITE_URL = "https://rupeshdevlopes.vercel.app/"
 private const val DEV_INSTAGRAM_URL = "https://www.instagram.com/rupesh_adhikari101"
 private const val DEV_AVATAR_URL = "https://github.com/RUPESHADHIKARI.png"
+private const val DEV_NYAN_GITHUB_URL = "https://github.com/nayan-nepal"
+private const val DEV_NYAN_INSTAGRAM_URL = "https://www.instagram.com/nayan_nepal8/"
+private const val DEV_NYAN_AVATAR_URL = "https://github.com/nayan-nepal.png"
 
 // MELORA brand accents: the app's pink/purple seeds plus a cyan edge.
 private val BrandCyan = Color(0xFF22D3EE)
@@ -442,6 +445,69 @@ fun AboutScreen(
                     }
                     FilledTonalButton(
                         onClick = { uriHandler.openUri(DEV_INSTAGRAM_URL) },
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(48.dp)
+                    ) {
+                        Icon(
+                            painterResource(R.drawable.instagram),
+                            contentDescription = stringResource(R.string.cd_instagram_profile)
+                        )
+                    }
+                }
+
+                Spacer(Modifier.height(20.dp))
+
+                // Second lead credited just below the creator.
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.Center,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    ContributorAvatar(
+                        avatarUrl = DEV_NYAN_AVATAR_URL,
+                        sizeDp = 96,
+                        contentDescription = "Nayan Nepal",
+                    )
+
+                    Spacer(Modifier.width(16.dp))
+
+                    Column {
+                        Text(
+                            text = "Nayan Nepal",
+                            style = MaterialTheme.typography.headlineMedium,
+                            fontWeight = FontWeight.Black,
+                            color = MaterialTheme.colorScheme.onSurface,
+                            letterSpacing = (-0.5).sp,
+                        )
+                        Text(
+                            text = stringResource(R.string.credits_lead_developer),
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.SemiBold,
+                            color = MaterialTheme.colorScheme.primary,
+                        )
+                    }
+                }
+
+                Spacer(Modifier.height(20.dp))
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    FilledTonalButton(
+                        onClick = { uriHandler.openUri(DEV_NYAN_GITHUB_URL) },
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(48.dp)
+                    ) {
+                        Icon(
+                            painterResource(R.drawable.github),
+                            contentDescription = stringResource(R.string.cd_github_profile)
+                        )
+                    }
+                    FilledTonalButton(
+                        onClick = { uriHandler.openUri(DEV_NYAN_INSTAGRAM_URL) },
                         modifier = Modifier
                             .weight(1f)
                             .height(48.dp)
